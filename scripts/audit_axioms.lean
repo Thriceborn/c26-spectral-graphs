@@ -1,0 +1,33 @@
+import C26Spectral
+
+-- C26Spectral.GraphCore
+#print axioms C26Spectral.GraphCore.c26Adj_symm
+#print axioms C26Spectral.GraphCore.c26Adj_irrefl
+#print axioms C26Spectral.GraphCore.c26_three_regular
+#print axioms C26Spectral.GraphCore.c26_handshaking_sum
+#print axioms C26Spectral.GraphCore.L26_symmetric
+#print axioms C26Spectral.GraphCore.L26_trace
+#print axioms C26Spectral.GraphCore.L26_a2pp_intertwining
+#print axioms C26Spectral.GraphCore.Q_A2pp_char_det
+#print axioms C26Spectral.GraphCore.a2ppCubic_neg_at_lo
+#print axioms C26Spectral.GraphCore.a2ppCubic_pos_at_hi
+#print axioms C26Spectral.GraphCore.exists_nu1_exact_bracket
+#print axioms C26Spectral.GraphCore.a2ppCubic_strictMono_on_unit
+#print axioms C26Spectral.GraphCore.nu1_inside_ramanujan_window
+#print axioms C26Spectral.GraphCore.L5_polar_dipole_eigenpair
+#print axioms C26Spectral.GraphCore.L5_radial_breathing_eigenpair
+
+
+-- C26Spectral.FosterAndGraphInvariants
+#print axioms C26Spectral.FosterAndGraphInvariants.c26_a2pp_resolvent_exact_inverse
+#print axioms C26Spectral.FosterAndGraphInvariants.c26_foster_integer_zeros_and_dc_pin
+#print axioms C26Spectral.FosterAndGraphInvariants.c26_foster_pole_zero_interlacing_and_residues
+#print axioms C26Spectral.FosterAndGraphInvariants.c26_a1pp_dark_orthogonality_at_u_minus4
+#print axioms C26Spectral.FosterAndGraphInvariants.dual_c26_polar_cap_foster_flat_band_zero
+#print axioms C26Spectral.FosterAndGraphInvariants.c26_cubic_discriminants_exact_formula
+#print axioms C26Spectral.FosterAndGraphInvariants.c26_galois_1d_nonabelian_vs_2d_abelian_dichotomy
+#print axioms C26Spectral.FosterAndGraphInvariants.universal_star_hub_msf_optimal_weight_and_gain
+#print axioms C26Spectral.FosterAndGraphInvariants.l79_proj_msf_flat_optimal_plateau
+#print axioms C26Spectral.FosterAndGraphInvariants.c26_cheeger_cut_12_and_dual_cheeger_12_7
+
+

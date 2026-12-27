@@ -1,0 +1,23 @@
+name: Verify Lean 4 Proofs
+on: [push, pull_request]
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Fetch prebuilt Mathlib oleans
+        run: lake exe cache get
+      - name: Static escape-hatch gate
+        run: |
+          python3 -c "import re,pathlib; fs=sorted(pathlib.Path('C26Spectral').rglob('*.lean')); h=[(str(p),m.group(0)) for p in fs for m in re.finditer(r'\b(sorry|admit|native_decide|unsafe|implemented_by)\b|^[ \t]*axiom\b', re.sub(r'--[^\n]*','',re.sub(r'/-.*?-/','',p.read_text(),flags=re.S)), flags=re.M)]; assert not h, h; print(f'Static gate OK ({len(fs)} files)')"
+      - name: Build C26Spectral
+        run: lake build
+      - name: Axiom audit
+        run: |
+          OUT=$(lake env lean scripts/audit_axioms.lean 2>&1)
+          echo "$OUT"
+          echo "$OUT" | grep -qE "sorryAx|ofReduceBool|ofReduceNat" && exit 1 || true

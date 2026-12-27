@@ -1,0 +1,2 @@
+import C26Spectral.GraphCore
+import C26Spectral.FosterAndGraphInvariants
