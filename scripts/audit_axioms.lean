@@ -1,6 +1,6 @@
 import C26Spectral
 
--- C26Spectral.GraphCore
+-- C26Spectral.GraphCore (15 public theorems/lemmas)
 #print axioms C26Spectral.GraphCore.c26Adj_symm
 #print axioms C26Spectral.GraphCore.c26Adj_irrefl
 #print axioms C26Spectral.GraphCore.c26_three_regular
@@ -17,8 +17,29 @@ import C26Spectral
 #print axioms C26Spectral.GraphCore.L5_polar_dipole_eigenpair
 #print axioms C26Spectral.GraphCore.L5_radial_breathing_eigenpair
 
+-- C26Spectral.D3hProjectors (20 public theorems/lemmas)
+#print axioms C26Spectral.D3hProjectors.c26_is_3_regular
+#print axioms C26Spectral.D3hProjectors.c26_adj_symmetric
+#print axioms C26Spectral.D3hProjectors.c26_trace_lap_78
+#print axioms C26Spectral.D3hProjectors.d3h_gen_c3_order3
+#print axioms C26Spectral.D3hProjectors.d3h_gen_sv_involution
+#print axioms C26Spectral.D3hProjectors.d3h_gen_sh_involution
+#print axioms C26Spectral.D3hProjectors.d3h_dihedral_relation
+#print axioms C26Spectral.D3hProjectors.d3h_sh_commutes_c3_sv
+#print axioms C26Spectral.D3hProjectors.c3_preserves_c26Adj
+#print axioms C26Spectral.D3hProjectors.sv_preserves_c26Adj
+#print axioms C26Spectral.D3hProjectors.sh_preserves_c26Adj
+#print axioms C26Spectral.D3hProjectors.d3hPerm_preserves_c26Adj
+#print axioms C26Spectral.D3hProjectors.d3h_permMat_commutes_c26Lap
+#print axioms C26Spectral.D3hProjectors.irrepProj_commutes_c26Lap
+#print axioms C26Spectral.D3hProjectors.d3h_character_orthogonality
+#print axioms C26Spectral.D3hProjectors.irrepProj_idempotent
+#print axioms C26Spectral.D3hProjectors.irrepProj_orthogonal
+#print axioms C26Spectral.D3hProjectors.irrepProj_completeness
+#print axioms C26Spectral.D3hProjectors.c26_irrepProj_traces
+#print axioms C26Spectral.D3hProjectors.c26_irrep_trace_sum_26
 
--- C26Spectral.FosterAndGraphInvariants
+-- C26Spectral.FosterAndGraphInvariants (10 public theorems/lemmas)
 #print axioms C26Spectral.FosterAndGraphInvariants.c26_a2pp_resolvent_exact_inverse
 #print axioms C26Spectral.FosterAndGraphInvariants.c26_foster_integer_zeros_and_dc_pin
 #print axioms C26Spectral.FosterAndGraphInvariants.c26_foster_pole_zero_interlacing_and_residues
@@ -30,4 +51,31 @@ import C26Spectral
 #print axioms C26Spectral.FosterAndGraphInvariants.l79_proj_msf_flat_optimal_plateau
 #print axioms C26Spectral.FosterAndGraphInvariants.c26_cheeger_cut_12_and_dual_cheeger_12_7
 
+-- C26Spectral.StarHubL79 (5 public theorems/lemmas)
+#print axioms C26Spectral.StarHubL79.card_V79
+#print axioms C26Spectral.StarHubL79.L79_star_chiral_eigenpair
+#print axioms C26Spectral.StarHubL79.L79_proj_chiral_invariant
+#print axioms C26Spectral.StarHubL79.L79_star_breathing_eigenpair
+#print axioms C26Spectral.StarHubL79.L79_proj_breathing_eigenpair
 
+-- C26Spectral.PyramidL9L10 (9 public theorems/lemmas)
+#print axioms C26Spectral.PyramidL9L10.L9_symmetric
+#print axioms C26Spectral.PyramidL9L10.L9_zero_row_sum
+#print axioms C26Spectral.PyramidL9L10.L9_transverse_apex_null
+#print axioms C26Spectral.PyramidL9L10.L9_axial_focusing_eigenpair
+#print axioms C26Spectral.PyramidL9L10.L9_quadB1_eigenpair
+#print axioms C26Spectral.PyramidL9L10.L9_quadB2_eigenpair
+#print axioms C26Spectral.PyramidL9L10.L9_radialShear_eigenpair
+#print axioms C26Spectral.PyramidL9L10.L10_observer_breathing_eigenpair
+#print axioms C26Spectral.PyramidL9L10.L10_apex_focusing_eigenpair
+
+-- C26Spectral.CrossModuleBridges (9 public theorems/lemmas)
+#print axioms C26Spectral.CrossModuleBridges.core_proj_relabeling_bijection
+#print axioms C26Spectral.CrossModuleBridges.graphCore_d3hProjectors_adj_isomorphism
+#print axioms C26Spectral.CrossModuleBridges.permMat_projToCore_mul_coreToProj
+#print axioms C26Spectral.CrossModuleBridges.graphCore_L26_conj_d3hProjectors_c26Lap
+#print axioms C26Spectral.CrossModuleBridges.foster_edge_table_matches_c26Graph
+#print axioms C26Spectral.CrossModuleBridges.foster_resolvent_and_cubic_match_graphCore
+#print axioms C26Spectral.CrossModuleBridges.graphCore_L26_zero_row_sum
+#print axioms C26Spectral.CrossModuleBridges.starHub_L79_breathing_on_c26
+#print axioms C26Spectral.CrossModuleBridges.pyramid_L10_golden_observer_eigenvalue_separation

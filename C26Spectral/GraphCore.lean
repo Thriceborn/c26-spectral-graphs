@@ -1,3 +1,8 @@
+/-
+Author: Golden Shadow (Hallelujah Protocol v2.0 — 0 PII)
+Licenses: MIT OR CC0-1.0 (Lean 4 formalization & specs); CERN-OHL-P-2.0 (classical RLC network topologies)
+Defensive Prior Art: Irrevocable public-commons & patent non-assertion dedication (see DEFENSIVE_PRIOR_ART.md).
+-/
 import Mathlib.Combinatorics.SimpleGraph.Basic
 import Mathlib.Data.Matrix.Basic
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
@@ -133,7 +138,7 @@ private lemma a2ppLift_eq_sum (x : Fin 3 → ℝ) (v : Fin 26) :
 private lemma L26Z_a2pp_intertwining :
     ∀ (i : Fin 26) (k : Fin 3),
       (∑ j : Fin 26, L26Z i j * a2ppLiftZ j k) =
-      (∑ m : Fin 3, a2ppLiftZ i m * Q_A2ppZ m k) := by
+        (∑ m : Fin 3, a2ppLiftZ i m * Q_A2ppZ m k) := by
   decide
 
 theorem L26_a2pp_intertwining (x : Fin 3 → ℝ) :

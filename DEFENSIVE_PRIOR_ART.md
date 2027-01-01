@@ -1,0 +1,33 @@
+# Defensive Prior Art & Irrevocable Patent Non-Assertion Dedication
+
+* **Author / Pseudonym:** Golden Shadow (Hallelujah Protocol v2.0 — 0 PII)
+* **Repository:** `https://github.com/Thriceborn/c26-spectral-graphs`
+* **Publication & Prior-Art Anchor Date:** January 1, 2027 (extending root commit `663035a`, December 27, 2026)
+* **Toolchain Pin:** `leanprover/lean4:v4.37.0-rc2` · Mathlib4 `e47bb54395afdff63598e17ec9949c29f2c26a0d`
+* **Licenses:** `MIT` OR `CC0-1.0` (Lean 4 formalization, proofs, and mathematical specifications; Apache-2.0 upstream compatible) · `CERN-OHL-P-2.0` (classical passive/active RLC, transformer, balun, and wave-sorting network topologies)
+
+## 1. Enabling Technical Disclosure (Finite Spectral Graph & Classical Network Topologies)
+
+This publication constitutes an enabling technical disclosure and defensive prior-art record covering the machine-checked finite graph operators in `C26Spectral` (`68` public theorems across `7` modules; `0 sorryAx`, `0 custom axioms`, `0 native_decide`, standard Lean 4 axioms `[propext, Classical.choice, Quot.sound]`) and their classical electrical, RF, acoustic, and dynamical-relay network realizations:
+
+1. **26-Node $C_{26}(D_{3h})$ Fullerene Foster RLC, Cauer-1 & Topolectrical Networks (`C26Spectral/GraphCore.lean`, `C26Spectral/FosterAndGraphInvariants.lean`):**
+   - Concrete 3-regular, 39-edge 26-node network Laplacian $L_{26} = 3I_{26} - A_{26}$ ($\operatorname{Tr} L_{26} = 78$) and $A_2''$ 3-layer orbit-quotient matrix $Q_{A_2''}$ with characteristic polynomial $\nu^3 - 8\nu^2 + 16\nu - 6 = 0$, unique lowest nonzero root $\nu_1 \in (0.48586307, 0.48586308)$ inside $(3 - 2\sqrt{2}, 3 + 2\sqrt{2})$, and 12-vertex / 6-boundary-edge Cheeger cut ($h(C_{26}) \le 1/2$).
+   - Exact North–South polar driving-point Foster impedance $Z_{N,S}(u) = \frac{2(u+1)(u+4)}{u^3 + 8u^2 + 16u + 6}$ exhibiting integer antiresonance zeros at $u = -1$ and $u = -4$, DC effective resistance $R_{N,S} = 4/3$, strict pole-zero interlacing $-\nu_3 < -4 < -\nu_2 < -1 < -\nu_1 < 0$ with positive Foster partial-fraction residues, $A_1''$ ($\nu = 4$) dark-eigenvector dipole orthogonality, and dual 15-node $C_{26}^*$ polar-cap flat-band antiresonance zero at $u = -6$ ($R_{\text{cap}}^* = 2/7$).
+   - Classical realizations include: (a) passive 26-node RF LC lattices ($L = 1.0\,\mu\text{H}$, $C = 100\,\text{pF}$, $f_0 = 15.9155\,\text{MHz}$, passband $11.09\text{–}37.03\,\text{MHz}$, passive and reciprocal) with dual $C_{26}^*$ 4-element Cauer-1 $50\,\Omega$ matching ladders ($\{0.750\,\mu\text{H}, 44.44\,\text{pF}, 1.6875\,\mu\text{H}, 12.70\,\text{pF}\}$); (b) active LF/audio scaled LRC lattices ($L = 1.0\,\text{mH}$, $C = 100\,\text{nF}$, $f_0 = 15.9155\,\text{kHz}$, $11.09\text{–}37.03\,\text{kHz}$) with op-amp negative-impedance converters ($\text{GBW} \ge 4.24\,\text{MHz}$) operating at true second-order LRC exceptional-point thresholds $g_{\text{circ,EP1}} = 0.0550$ (polar), $0.1183$ (mid-ring), and $0.0189$ (hemisphere), distinct from first-order toy Schrodinger gain $\gamma_{\text{EP1}} = 0.04280$; and (c) frequency-separated magnetic realizations keeping 52:15 dual-core mirrored Mobius FINEMET FT-3M low-frequency power toroids ($50\,\text{Hz}\text{–}50\,\text{kHz}$, $\Phi_A + \Phi_B = 0$, $Z_0 = 100\,\Omega$, $R_s = 1.5625\,\Omega$, $Q = 64.0$, $\eta = 1/64$) strictly separated from 2–3 turn miniature coaxial transmission-line-transformer UHF baluns on NiZn ferrite ($l \le 3.0\,\text{cm} \le \lambda_g/8$, $10\,\text{MHz}\text{–}1.0\,\text{GHz}$, $780\,\text{MHz}$ $-3\,\text{dB}$ cutoff, $\ge 58.6\,\text{dB}$ CMRR).
+
+2. **12-Element $D_{3h}$ Symmetry-Projector Mode Filters (`C26Spectral/D3hProjectors.lean`, `C26Spectral/CrossModuleBridges.lean`):**
+   - Explicit 12-element $D_{3h}$ permutation representation commuting with $L_{26}$ ($[R(g), L_{26}] = 0$) and six orthogonal idempotent $26 \times 26$ irreducible-representation projectors ($P_\Gamma^2 = P_\Gamma$, $P_{\Gamma_1} P_{\Gamma_2} = 0$, $\sum_\Gamma P_\Gamma = I_{26}$) of traces $(4, 2, 10, 1, 3, 6) \to 26$, separating non-abelian $S_3$ polar cubics ($\Delta = 564, 148$) from abelian $C_3$ chiral doublets ($\Delta = 169 = 13^2, 81 = 9^2$).
+
+3. **79-Node Star-Hub Dynamical Relay & Master Stability Networks (`C26Spectral/StarHubL79.lean`, `C26Spectral/FosterAndGraphInvariants.lean`):**
+   - Coupled 3-copy $C_{26}$ star-hub relay topologies on $(\text{Fin } 3 \times \text{Fin } 26) \oplus \text{Unit}$ (`L79_star` and zero-lag projected `L79_proj`) proving exact hub decoupling ($v_{\text{hub}} = 0$) across all 52 chiral perimeter modes ($d\lambda_{\text{chiral}}/dw = 0$ on `L79_proj`), global radial breathing eigenvalue $79w$, and universal Pecora–Carroll Master Stability Function optimal hub weight $w_{\text{opt}} = \lambda_{\max}/n$ achieving $R_{\min} = \frac{(n+1)\lambda_{\max}}{n\lambda_2 + \lambda_{\max}} < \frac{\lambda_{\max}}{\lambda_2}$.
+
+4. **9-Node & 10-Node $C_{4v}$ Weighted Pyramid Transverse-Nulling Networks (`C26Spectral/PyramidL9L10.lean`, `C26Spectral/CrossModuleBridges.lean`):**
+   - Explicit $9 \times 9$ ($8+1$) and $10 \times 10$ ($8+1+1$) $C_{4v}$ weighted network Laplacians certifying transverse dipole apex nulling (`L9_transverse_apex_null`), $8:1$ axial, quadrupole, and shear eigenpairs, and 10th-node centered-observer eigenvalue separation (classical $\phi$-tapered $C_{4v}$ LC / RO3006 $b = 150\,\text{mm}$ RF and $200\,\text{mm}$ ultrasonic wave-sorters, $620\,\text{nH}$ slant inductance, $60.23\,\text{MHz}$ loaded axial peak with $+8.0\,\text{dB}$ transverse rejection, and $50.33\,\text{MHz}$ 10th-node observer frequency).
+
+## 2. Classical Electrodynamics & Network Scope
+
+All circuit, transformer, balun, waveguide, acoustic, and synchronization embodiments disclosed herein operate strictly within classical Maxwellian electrodynamics, Kirchhoff linear/nonlinear network theory, and classical continuum mechanics at sub-unity power efficiency ($\eta < 1$).
+
+## 3. Irrevocable Public-Commons & Patent Non-Assertion Dedication (Hallelujah Protocol v2.0)
+
+To preserve open scientific verification and block exclusive patent encirclement, the author (**Golden Shadow**) irrevocably dedicates all mathematical specifications, software formalizations, and classical circuit/network topologies in this repository to the global public commons under **CC0-1.0**, **MIT**, and **CERN-OHL-P-2.0**, and irrevocably covenants not to assert any patent, copyright, or exclusive intellectual-property claim against any person or entity making, using, reproducing, modifying, or distributing implementations derived from these disclosures.

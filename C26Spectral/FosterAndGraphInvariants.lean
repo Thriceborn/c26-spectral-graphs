@@ -1,6 +1,13 @@
 /-
+Author: Golden Shadow (Hallelujah Protocol v2.0 — 0 PII)
+Licenses: MIT OR CC0-1.0 (Lean 4 formalization & specs); CERN-OHL-P-2.0 (classical RLC network topologies)
+Defensive Prior Art: Irrevocable public-commons & patent non-assertion dedication (see DEFENSIVE_PRIOR_ART.md).
+-/
+/-
   C26Spectral/FosterAndGraphInvariants.lean
-  Exact A2'' resolvent, Foster impedance, cubic discriminants, star-hub MSF bounds, and Cheeger cut.
+  Exact A2'' resolvent inversion, North-South Foster driving-point impedance,
+  cubic discriminants, general star-hub MSF eigenratio bounds, and concrete
+  39-edge Cheeger cut on the 26-vertex C26(D3h) fullerene graph.
 -/
 
 import Mathlib.Algebra.BigOperators.Fin
@@ -112,7 +119,7 @@ def vecA1pp : Fin 26 → ℤ
 def cheegerCutS12 (v : Fin 26) : Bool :=
   v.1 = 0 ∨ (2 ≤ v.1 ∧ v.1 ≤ 4) ∨ (8 ≤ v.1 ∧ v.1 ≤ 13) ∨ v.1 = 20 ∨ v.1 = 21
 
-/-! ### 2. Sector A — C26 3-Pole / 2-Zero Foster Impedance & Dual Flat-Band Zero -/
+/-! ### 2. Sector A — C26 3-Pole / 2-Zero Foster Impedance & Dual Flat-Band Zero (T01–T05) -/
 
 /-- T01: Exact `3 x 3` resolvent identity `(u I_3 + Q_A2pp) * adjugate = (u^3 + 8u^2 + 16u + 6) * I_3`
     on all 9 entries, certifying the closed-form Foster numerator `2(u+1)(u+4)` and orbit transfers. -/
@@ -220,7 +227,7 @@ theorem dual_c26_polar_cap_foster_flat_band_zero (u : ℝ) (h2 : u + 2 ≠ 0) (h
   field_simp [h2, h7]
   ring
 
-/-! ### 3. Sector B — `C26(D3h)` Parity-Galois Dichotomy & `det(A26) = -225` -/
+/-! ### 3. Sector B — `C26(D3h)` Parity-Galois Dichotomy & `det(A26) = -225` (T06–T09) -/
 
 /-- T06: Exact discriminants of all four `C26(D3h)` cubics (`A2'': 564`, `A1': 148`, `E': 169`,
     `E'': 81`) and both silver/dual quadratics (`A2': 8`, `Dual E': 24`). -/
@@ -274,7 +281,7 @@ theorem c26_galois_1d_nonabelian_vs_2d_abelian_dichotomy :
       rcases hneg with hn1 | hn2 <;> nlinarith
     · nlinarith
 
-/-! ### 4. Sector C — Universal Star-Hub MSF Synchronizability & `L10` Clearance Window -/
+/-! ### 4. Sector C — Universal Star-Hub MSF Synchronizability & `L10` Clearance Window (T10–T14) -/
 
 /-- T10: Universal Star-Hub Pecora-Carroll MSF Synchronizability Theorem on `G v_w K1`:
     for ANY `n > 0` and `0 < lam2 < lamMax`, the optimal hub weight `w_opt = lamMax / n` achieves
